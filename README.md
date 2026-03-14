@@ -1,2 +1,2 @@
 # Blocktime
-sample
+Interval Between Blocks
